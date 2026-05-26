@@ -1,0 +1,29 @@
+recursos = [
+    ["Ana", 8, 8, 9, 8, 8],
+    ["Carlos", 10, 9, 8, 9, 10],
+    ["Laura", 7, 8, 7, 8, 7],
+    ["Pedro", 9, 9, 9, 9, 9]
+]
+
+def calcular_horas(fila):
+    total = 0
+
+    for i in range(1, 6):
+        total = total + fila[i]
+
+    if total > 40:
+        estado = "Sobretiempo"
+    else:
+        estado = "Horario Estándar"
+
+    return total, estado
+
+for recurso in recursos:
+    nombre = recurso[0]
+
+    total, estado = calcular_horas(recurso)
+
+    print("Nombre:", nombre)
+    print("Total horas:", total)
+    print("Clasificación:", estado)
+    print("-------------------")
