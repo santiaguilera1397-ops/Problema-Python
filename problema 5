@@ -26,4 +26,4 @@ for recurso in recursos:
     print("Nombre:", nombre)
     print("Total horas:", total)
     print("Clasificación:", estado)
-    print("-------------------")
+  
